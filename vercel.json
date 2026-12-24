@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "DressingConcept-BE/api/index.py",
+      "use": "@vercel/python"
+    },
+    {
+      "src": "DressingConcept-FE/package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "build"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "DressingConcept-BE/api/index.py"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "DressingConcept-FE/build/$1"
+    }
+  ]
+}

@@ -6,7 +6,11 @@ from datetime import timedelta
 pymysql.install_as_MySQLdb()
 
 class Config:
-    SQLALCHEMY_DATABASE_URI = 'mysql://root:jaikeerthi07a@localhost/dress'
+    # Use SQLite on Vercel deployment only; MySQL locally
+    if os.environ.get('VERCEL'):
+        SQLALCHEMY_DATABASE_URI = os.environ.get('DATABASE_URL', 'sqlite:////tmp/dress.db')
+    else:
+        SQLALCHEMY_DATABASE_URI = os.environ.get('DATABASE_URL', 'mysql://root:jaikeerthi07a@localhost/dress')
     SQLALCHEMY_TRACK_MODIFICATIONS = False
 
     # File upload configuration
