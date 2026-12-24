@@ -6,7 +6,7 @@ from datetime import timedelta
 pymysql.install_as_MySQLdb()
 
 class Config:
-    SQLALCHEMY_DATABASE_URI = 'mysql://root:root123@localhost/dress'
+    SQLALCHEMY_DATABASE_URI = 'mysql://root:jaikeerthi07a@localhost/dress'
     SQLALCHEMY_TRACK_MODIFICATIONS = False
 
     # File upload configuration
