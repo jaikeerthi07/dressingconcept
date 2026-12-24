@@ -19,8 +19,16 @@
       "dest": "DressingConcept-BE/api/index.py"
     },
     {
-      "src": "/(.*)",
+      "src": "/static/(.*)",
+      "dest": "DressingConcept-FE/build/static/$1"
+    },
+    {
+      "src": "/(.*\\..*)",
       "dest": "DressingConcept-FE/build/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "DressingConcept-FE/build/index.html"
     }
   ]
 }
