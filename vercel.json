@@ -16,19 +16,19 @@
   "routes": [
     {
       "src": "/api/(.*)",
-      "dest": "DressingConcept-BE/api/index.py"
+      "dest": "/DressingConcept-BE/api/index.py"
     },
     {
       "src": "/static/(.*)",
-      "dest": "DressingConcept-FE/build/static/$1"
+      "dest": "/DressingConcept-FE/static/$1"
     },
     {
       "src": "/(.*\\..*)",
-      "dest": "DressingConcept-FE/build/$1"
+      "dest": "/DressingConcept-FE/$1"
     },
     {
       "src": "/(.*)",
-      "dest": "DressingConcept-FE/build/index.html"
+      "dest": "/DressingConcept-FE/index.html"
     }
   ]
 }
