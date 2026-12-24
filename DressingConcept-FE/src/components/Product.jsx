@@ -11,11 +11,13 @@ const API_BASE_URL = `${BASE_URL}/api`;
 const API = `${BASE_URL}/api`;
 
 const api = axios.create({
+  baseURL: '/api',
   withCredentials: true,
   headers: {
     'Content-Type': 'application/json'
   }
 });
+api.interceptors.request.use((c) => { if (typeof c.url === 'string' && c.url.startsWith('/api/')) c.url = c.url.slice(4); return c; });
 
 const API_URL = "/products";
 
