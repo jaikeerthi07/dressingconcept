@@ -20,7 +20,7 @@ import {
 } from "react-icons/fa";
 import axios from 'axios';
 
-const BASE_URL = 'http://localhost:5000';
+const BASE_URL = '';
 const API_BASE_URL = `${BASE_URL}/api`;
 const API = `${BASE_URL}/api`;
 

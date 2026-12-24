@@ -48,7 +48,7 @@ const Login = () => {
       try {
         // First try employee login
         console.log("Attempting employee login...");
-        const employeeResponse = await axios.post("http://localhost:5000/api/auth/login",
+        const employeeResponse = await axios.post("/api/auth/login",
           { email, password },
           { withCredentials: true }
         );
@@ -85,7 +85,7 @@ const Login = () => {
 
       // If employee login fails, try the old login endpoint
       console.log("Trying old login endpoint...");
-      const oldResponse = await axios.post("http://localhost:5000/api/login", {
+      const oldResponse = await axios.post("/api/login", {
         email,
         password
       });

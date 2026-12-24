@@ -14,7 +14,7 @@ import {
 
 import axios from 'axios';
 
-const BASE_URL = 'http://localhost:5000';
+const BASE_URL = '';
 const API_BASE_URL = `${BASE_URL}/api`;
 const API = `${BASE_URL}/api`;
 
@@ -32,7 +32,7 @@ const AdminAttendance = () => {
   const [selectedDate, setSelectedDate] = useState(format(new Date(), "yyyy-MM-dd"));
   const [toast, setToast] = useState(null);
 
-  const API_BASE_URL = "http://localhost:5000/api";
+  const API_BASE_URL = "/api";
   const token = localStorage.getItem("token");
 
   

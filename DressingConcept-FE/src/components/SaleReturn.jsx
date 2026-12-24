@@ -6,7 +6,7 @@ import { saveAs } from 'file-saver';
 import jsPDF from 'jspdf';
 import autoTable from 'jspdf-autotable';
 
-const BASE_URL = 'http://localhost:5000';
+const BASE_URL = '';
 const API_BASE_URL = `${BASE_URL}/api`;
 
 const api = axios.create({
